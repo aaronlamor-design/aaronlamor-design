@@ -11,3 +11,5 @@ HTML CSS JavaScript Nodejs Nodejs-Express
 
 ## 💬 Connect with me @:
 [MyLinkedIn](https://www.linkedin.com/in/aaron-lamoreaux-285806205/) • [My Scrimba Profile](https://scrimba.com/u42d37b8/?via=u42d37b8)
+
+### if you want to learn coding I do recommend Scrimba. Sign up for Scrimba [here](https://scrimba.com/?via=u42d37b8) or click any other link Scrimba link in this file and get a Discount off your pro Scrimba subscription when you sign up.
